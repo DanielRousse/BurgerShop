@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Bob's - Experiencia Interactiva</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Encabezado de la página -->
+        <header class="app-header">
+            <h1 class="logo">Burger <span>Bob's</span></h1>
+            <p class="tagline">Interacciones HTML & CSS de alto nivel</p>
+        </header>
+
+        <main class="content-grid">
+            <!-- Escenario 1: Retroalimentación Visual -->
+            <section class="card scenario-card">
+                <span class="scenario-badge">🍔 Escenario 1</span>
+                <h2>Retroalimentación Visual</h2>
+                <p class="description">Interactúa con los elementos a continuación para ver los efectos de hover y active.</p>
+                
+                <div class="interactive-controls">
+                    <!-- Tarea 1: Hover -->
+                    <div class="control-group">
+                        <span class="task-num">Tarea 1 (Pasa el mouse)</span>
+                        <a href="#" class="btn-town">¡VEN A BURGER TOWN!</a>
+                    </div>
+                    
+                    <!-- Tarea 2: Active -->
+                    <div class="control-group">
+                        <span class="task-num">Tarea 2 (Mantén presionado)</span>
+                        <button class="btn-burger">¡BURGER TOWN!</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Escenario 2: Contenido Visual e Interacción -->
+            <section class="card scenario-card">
+                <span class="scenario-badge">🍟 Escenario 2</span>
+                <h2>Contenido Visual e Interacción</h2>
+                <p class="description">Uso de pseudoclases avanzadas para cambiar estados de manera reactiva sin JavaScript.</p>
+                
+                <div class="interactive-controls">
+                    <!-- Tarea 4: Palabra para activar el cambio de color -->
+                    <div class="control-group text-center">
+                        <span class="task-num">Tarea 4: Haz clic en la palabra para cambiar el color del título</span>
+                        <label for="header-toggle" class="arroz-trigger">¡ARROZ!</label>
+                    </div>
+
+                    <!-- Input Checkbox Oculto para cambiar el color del label contiguo -->
+                    <input type="checkbox" id="header-toggle" class="hidden-checkbox">
+                    
+                    <!-- Tarea 3 & 4: Título Dinámico y la Imagen -->
+                    <label for="header-toggle" class="burger-heading">¡Una imagen de una HAMBURGUESA!</label>
+                    
+                    <div class="image-container">
+                        <img src="burger.png" alt="Deliciosa Hamburguesa de Burger Bob" class="burger-img">
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 Burger Bob's Town. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>

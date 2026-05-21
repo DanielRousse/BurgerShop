@@ -1,0 +1,277 @@
+/* Custom Variables for Burger Bob Theme */
+:root {
+    --bg-dark: #121214;
+    --card-bg: #1c1c21;
+    --primary: #ff9f1c;
+    --primary-hover: #ffb703;
+    --primary-active: #e85d04;
+    --accent: #2ec4b6;
+    --text-main: #f8f9fa;
+    --text-muted: #adb5bd;
+    --border-color: #2b2b36;
+    --font-sans: 'Outfit', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+}
+
+/* Base reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+/* App container */
+.app-container {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Header styling */
+.app-header {
+    text-align: center;
+}
+
+.app-header .logo {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--text-main);
+}
+
+.app-header .logo span {
+    color: var(--primary);
+    font-style: italic;
+}
+
+.app-header .tagline {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    font-weight: 300;
+    margin-top: 0.5rem;
+}
+
+/* Content grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+/* Card layout */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    padding: 2.5rem;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(255, 159, 28, 0.05);
+}
+
+.scenario-badge {
+    background: rgba(255, 159, 28, 0.1);
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.card h2 {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.description {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.interactive-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.task-num {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   🍔 ESCENARIO 1
+   ========================================================================== */
+
+/* Tarea 1: Hover sobre "¡VEN A BURGER TOWN!" */
+.btn-town {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--text-main);
+    border: 2px solid var(--text-main);
+    padding: 0.8rem 1.8rem;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Requisitos Tarea 1: Cambiar de color, Aumentar ligeramente tamaño, Cursor pointer (:hover) */
+.btn-town:hover {
+    color: var(--bg-dark);
+    background-color: var(--primary);
+    border-color: var(--primary);
+    transform: scale(1.06); /* Aumenta ligeramente de tamaño */
+    cursor: pointer; /* Cambia el cursor a pointer */
+    box-shadow: 0 8px 20px rgba(255, 159, 28, 0.3);
+}
+
+/* Tarea 2: Active sobre "¡BURGER TOWN!" */
+.btn-burger {
+    background-color: var(--primary);
+    color: var(--bg-dark);
+    border: none;
+    padding: 0.9rem 1.8rem;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 159, 28, 0.2);
+    transition: all 0.15s ease;
+}
+
+.btn-burger:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Requisitos Tarea 2: Cambiar de color mientras se hace clic, Simular botón presionado (:active) */
+.btn-burger:active {
+    background-color: var(--primary-active); /* Cambia de color al hacer clic */
+    transform: translateY(3px) scale(0.97); /* Simula botón presionado */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Sombra disminuye para realismo */
+}
+
+
+/* ==========================================================================
+   🍟 ESCENARIO 2
+   ========================================================================== */
+
+/* Tarea 4: Palabra para activar el cambio de color (¡ARROZ!) */
+.arroz-trigger {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px dashed var(--border-color);
+    padding: 0.8rem 2rem;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--accent);
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.3s, border-color 0.3s;
+}
+
+.arroz-trigger:hover {
+    background: rgba(46, 196, 182, 0.1);
+    border-color: var(--accent);
+}
+
+/* Checkbox oculto */
+.hidden-checkbox {
+    display: none;
+}
+
+/* Encabezado: "¡Una imagen de una HAMBURGUESA!" */
+.burger-heading {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--text-main);
+    transition: color 0.4s ease;
+    margin-top: 1rem;
+    cursor: pointer; /* Por ser un label */
+}
+
+/* Requisito Tarea 4: Cuando se hace clic en "¡ARROZ!" (que activa el checkbox), el encabezado contiguo cambia de color */
+.hidden-checkbox:checked + .burger-heading {
+    color: var(--primary); /* Cambia a un color dorado cálido al estar activo */
+    text-shadow: 0 0 10px rgba(255, 159, 28, 0.3);
+}
+
+/* Tarea 3: Imagen de Hamburguesa */
+.image-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+/* Requisitos Tarea 3: Ancho máximo, Bordes redondeados, Estar centrada */
+.burger-img {
+    max-width: 100%;       /* Ancho máximo de la imagen */
+    width: 280px;          /* Tamaño sugerido para centrado estético */
+    height: auto;
+    border-radius: 16px;   /* Bordes redondeados */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.burger-img:hover {
+    transform: scale(1.03);
+}
+
+/* Footer */
+.app-footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 300;
+    margin-top: 1rem;
+}
+
+/* Responsive adjustment */
+@media (max-width: 480px) {
+    .card {
+        padding: 1.5rem;
+    }
+    .app-header .logo {
+        font-size: 2.2rem;
+    }
+}
